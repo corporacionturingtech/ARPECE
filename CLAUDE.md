@@ -30,7 +30,7 @@ img/, Renders/, OneDrive_*/ y sus .zip  material original del cliente (HEIC, PNG
 *.docx, *.vtt  documento de observaciones y transcripciones de reuniones. No publicar.
 CNAME          dominio (GitHub Pages con Jekyll: las carpetas que empiezan por `_` no se publican)
 _seo/          robots.txt y sitemap.xml listos pero SIN publicar (el SEO se cobra aparte)
-_firmas/       3 opciones de firma de correo (HTML con estilos en línea y botón "Copiar firma"); no se publica. Abrir en local: http://localhost:8080/_firmas/index.html
+_firmas/       4 opciones de firma de correo (HTML con estilos en línea y botón "Copiar firma"); no se publica. Abrir en local: http://localhost:8080/_firmas/index.html
 assets/email/  logos pequeños para las firmas (se cargan desde https://arpece.com.ec/assets/email/; no borrar)
 .claude/launch.json   servidor de preview: python -m http.server 8080
 ```
@@ -51,7 +51,7 @@ assets/email/  logos pequeños para las firmas (se cargan desde https://arpece.c
 - Paleta y tipografía aprobadas por el cliente en la reunión del 10/11/2026. El manual pide Neusharp y Nexa (de pago); se mantiene Barlow hasta tener los archivos web. El amarillo `#f2b705` no está en el manual pero no se objetó.
 - Proveedores: Holcim, Plastigama y Rival Tubos agregados (logos enviados en 11/2026). Hay más marcas sin tachar en las hojas escaneadas del documento (Acesco, Adelca, Sika, UCEM, etc.); faltan sus logos en buena resolución. El de Wavin es pequeño (39 px de alto).
 - Byron puede enviar más fotos de obra y renders; evitar repetirlas en portada y cinta.
-- Firmas de correo: datos confirmados por el cliente el 5/12/2026 ("Mgs. Byron Peralta Arq.", Project Manager; contacto, correo, web y dirección física). Falta que elija una de las 3 opciones.
+- Firmas de correo: datos confirmados por el cliente el 5/12/2026 ("Mgs. Byron Peralta Arq.", Project Manager; contacto, correo, web y dirección física). Falta que elija una de las 4 opciones (la 4 es la clásica sin las letras T, W, E, D).
 - Cinta: el 5/12/2026 el cliente pidió volver a poner `obra-21` (armadura vista desde abajo), quitar `obra-22` (parrilla de varillas sobre plástico) y volver a poner una foto de columnas de hormigón con cerchas metálicas que no está en el material que tenemos: pedirle el archivo original.
 - Tercera y última reunión de ajustes; entregar con dominio y correo configurados.
 - SEO: servicio aparte (propuesta completa enviada, incluye Google Analytics, 420 USD), aún no aprobado. Mientras tanto la página lleva `<meta name="robots" content="noindex, nofollow">` para que no esté indexada. Al aprobarlo: quitar esa meta, mover `_seo/robots.txt` y `_seo/sitemap.xml` a la raíz (actualizar `lastmod`), descomentar el bloque SEO del `<head>` de `index.html`, dar de alta el dominio en Google Search Console, enviar el sitemap y enlazar la web desde la ficha de Google Maps. Google la había indexado sola antes del noindex (17/11/2026); tarda unos días en retirarla.
