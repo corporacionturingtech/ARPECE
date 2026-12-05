@@ -49,12 +49,12 @@
     ['obra-32', 'Obreros fundiendo una losa alivianada con bomba de hormigón'], ['obra-18', 'Estación total en un terreno con pasto'],
     ['obra-29', 'Mampostería de bloque en una vivienda en construcción'], ['obra-08'],
     ['obra-27', 'Equipo realizando un estudio de suelos en un terreno'], ['obra-31', 'Losa con bloques y armadura lista para fundir'],
-    ['obra-26', 'Vivienda en obra gris con escalera exterior'], ['obra-22'],
+    ['obra-26', 'Vivienda en obra gris con escalera exterior'], ['obra-21', 'Armadura de una columna vista desde abajo'],
     ['obra-20', 'Antena GPS topográfica junto a una vivienda'], ['obra-33', 'Losa recién fundida en una obra'],
     ['obra-09', 'Losa y columnas con vista al valle'], ['obra-30', 'Armadura de vigas sobre el encofrado de una losa']
   ];
   if (renders.length !== works.length) console.warn('La cinta debe tener el mismo número de renders y obras');
-  const gallery = renders.flatMap((r, i) => [r, works[i]]).filter(Boolean);
+  const gallery = Array.from({ length: Math.max(renders.length, works.length) }, (_, i) => [renders[i], works[i]]).flat().filter(Boolean);
   const track = document.getElementById('ribbon');
   const imgs = gallery.map(([f, alt]) =>
     `<img src="assets/photos/${f}.jpg" alt="${alt || 'Obra de ARPECE en ejecución'}" loading="lazy" height="340">`).join('');
