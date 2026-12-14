@@ -30,7 +30,7 @@ img/, Renders/, OneDrive_*/ y sus .zip  material original del cliente (HEIC, PNG
 *.docx, *.vtt  documento de observaciones y transcripciones de reuniones. No publicar.
 CNAME          dominio (GitHub Pages con Jekyll: las carpetas que empiezan por `_` no se publican)
 _seo/          robots.txt y sitemap.xml listos pero SIN publicar (el SEO se cobra aparte)
-_firmas/       5 opciones de firma (la 5 es la final; también en base64, y firma-arpece-base64.htm) de correo (HTML con estilos en línea y botón "Copiar firma"); no se publica. Abrir en local: http://localhost:8080/_firmas/index.html
+_firmas/       5 opciones de firma (la 5 es la final; también en base64, firma-arpece.htm (la final sola) y firma-arpece-base64.htm) de correo (HTML con estilos en línea y botón "Copiar firma"); no se publica. Abrir en local: http://localhost:8080/_firmas/index.html
 assets/email/  logos pequeños para las firmas (se cargan desde https://arpece.com.ec/assets/email/; no borrar)
 .claude/launch.json   servidor de preview: python -m http.server 8080
 ```
