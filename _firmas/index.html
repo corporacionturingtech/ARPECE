@@ -25,7 +25,7 @@
 <body>
 <div class="wrap">
   <h1>Firmas de correo · ARPECE</h1>
-  <p class="intro">Cuatro opciones para <b>proyectos@arpece.com.ec</b>. Cada firma usa solo tablas y estilos en línea para que se vea igual en Outlook, Gmail y el celular. El logo se carga desde <code>arpece.com.ec</code>.</p>
+  <p class="intro">Cuatro opciones (la 4 también en versión base64) para <b>proyectos@arpece.com.ec</b>. Cada firma usa solo tablas y estilos en línea para que se vea igual en Outlook, Gmail y el celular. El logo se carga desde <code>arpece.com.ec</code>.</p>
 
   <!-- ===================== OPCIÓN 1 ===================== -->
   <section class="opt">
@@ -167,6 +167,36 @@
       </div>
     </div>
     <button type="button" data-copy="firma4">Copiar firma</button><span class="ok" hidden>Copiada</span>
+  </section>
+
+  <!-- ===================== OPCIÓN 4 BASE64 ===================== -->
+  <section class="opt">
+    <h2>Opción 4 · Elegida, con el logo en base64</h2>
+    <p class="desc">La misma firma elegida, pero el logo va dentro del código (base64) y no se carga desde arpece.com.ec. Funciona en Outlook (escritorio y web) y Apple Mail; <b>Gmail no muestra imágenes en base64</b>, así que quien lea en Gmail verá la firma sin logo.</p>
+    <div class="mail">
+      <p class="fake">Saludos cordiales,</p>
+      <div id="firma4b">
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;color:#333333;">
+  <tr>
+    <td style="padding:0 18px 0 0;vertical-align:middle;">
+      <a href="https://arpece.com.ec" style="text-decoration:none;"><img src="data:image/png;base64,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" width="110" height="85" alt="ARPECE" style="display:block;border:0;width:110px;height:85px;"></a>
+    </td>
+    <td style="width:3px;background:#f2b705;font-size:0;line-height:0;">&nbsp;</td>
+    <td style="padding:0 0 0 18px;vertical-align:middle;">
+      <div style="font-size:13px;line-height:20px;color:#333333;">
+        <a href="tel:+593998764825" style="color:#333333;text-decoration:none;">099 876 4825</a>
+        <span style="color:#c99700;">&nbsp;|&nbsp;</span>
+        <a href="https://wa.me/593962122527" style="color:#333333;text-decoration:none;">WhatsApp 096 212 2527</a><br>
+        <a href="mailto:proyectos@arpece.com.ec" style="color:#333333;text-decoration:none;">proyectos@arpece.com.ec</a><br>
+        <a href="https://maps.app.goo.gl/Di24rEkrdVPR2DYb6" style="color:#333333;text-decoration:none;">Quito y García Moreno, Sangolquí</a><br>
+        <a href="https://arpece.com.ec" style="color:#333333;font-weight:bold;text-decoration:none;">arpece.com.ec</a>
+      </div>
+    </td>
+  </tr>
+</table>
+      </div>
+    </div>
+    <button type="button" data-copy="firma4b">Copiar firma</button><span class="ok" hidden>Copiada</span>
   </section>
 
   <section class="opt">
